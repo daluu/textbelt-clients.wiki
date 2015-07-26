@@ -1,0 +1,45 @@
+A list of available clients to use with [[Textbelt|http://www.textbelt.com]], if you don't want to use curl, REST, or build your own client. Most are to be installed/downloaded, and some are web accessible.
+
+**Clients from this project**
+
+[[Google Chrome Extension|https://chrome.google.com/webstore/detail/textbelter/clciehobfheendclpnmbgbalelignpoa]]
+
+Opera Extension - coming soon
+
+Windows Phone 8.1 app - 
+
+Windows 8 and 8.1 (Metro/Store) app - coming soon
+
+Safari Extension - coming soon
+For alternate download, unzip file, then double-click extracted file OR drag and drop it into Safari to install.
+
+Mac OS X dashboard widget - coming soon
+
+Unzip file then double-click extracted file to install.
+
+Windows 7/Vista gadget - coming soon
+
+Unzip file then double-click extracted file to install. **NOTE:** If you have problems installing the gadget, you can rename the file from textbelter.gadget to textbelter.zip then be sure extracted folder is named textbelter.gadget and finally copy folder to ***%UserProfile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets***, where ***%UserProfile%*** is usually ***C:\Users\YourUsername***. You may have to set folder options to show hidden and system files to find this folder location. Once copied, the gadget should show up in the gadgets list to add/install.
+
+Microsoft HTA app version (to run under IE7+) - coming soon
+
+**Textbelt API/service clients by others and provider of Textbelt API/service itself**
+
+[[Textbelt API/service and node.js client|https://github.com/typpo/textbelt]]
+
+[[SendSMS Mac app|https://itunes.apple.com/app/sendsms/id584131262?mt=12]]
+
+[[AppleScript to send SMS on Mac|http://www.thundercloudconsulting.com/tn031/]]
+
+Windows Phone app (manual install)
+https://dzone.com/articles/building-test-texting-system
+https://dzone.com/sites/all/files/WindowsPhoneTest.zip
+
+[[Python script sample|http://www.reddit.com/r/Python/comments/2m8ved/textbelt_send_sms_with_no_signup/]]
+
+Possible iPhone app development - Objective-C code for Textbelt
+http://www.raywenderlich.com/forums/viewtopic.php?f=2&t=18144
+
+Using Textbelt with curl and shell scripts
+http://ksuess.com/wp/?tag=textbelt
+http://osxdaily.com/2014/03/12/send-sms-text-message-from-command-line/
