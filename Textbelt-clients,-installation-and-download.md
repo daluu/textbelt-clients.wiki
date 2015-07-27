@@ -12,7 +12,7 @@ unzip file (if needed), then double-click extracted file OR drag and drop it int
 
 Opera Extension - coming soon
 
-Windows Phone 8.1 app - 
+Windows Phone 8.1 app - coming soon
 
 Windows 8 and 8.1 (Metro/Store) app - coming soon
 
