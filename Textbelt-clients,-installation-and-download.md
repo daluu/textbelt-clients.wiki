@@ -4,14 +4,16 @@ A list of available clients to use with [[Textbelt|http://www.textbelt.com]], if
 
 [[Google Chrome Extension|https://chrome.google.com/webstore/detail/textbelter/clciehobfheendclpnmbgbalelignpoa]]
 
+[[Firefox add-on/extension|https://github.com/daluu/textbelt-clients/raw/master/textbelter.xpi]]
+
+[[Safari Extension|https://github.com/daluu/textbelt-clients/raw/master/textbelter.safariextz]]
+unzip file (if needed), then double-click extracted file OR drag and drop it into Safari to install.
+
 Opera Extension - coming soon
 
 Windows Phone 8.1 app - 
 
 Windows 8 and 8.1 (Metro/Store) app - coming soon
-
-Safari Extension - coming soon
-For alternate download, unzip file, then double-click extracted file OR drag and drop it into Safari to install.
 
 Mac OS X dashboard widget - coming soon
 
