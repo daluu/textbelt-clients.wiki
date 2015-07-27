@@ -4,7 +4,8 @@ A list of available clients to use with [[Textbelt|http://www.textbelt.com]], if
 
 [[Google Chrome Extension|https://chrome.google.com/webstore/detail/textbelter/clciehobfheendclpnmbgbalelignpoa]]
 
-[[Firefox add-on/extension|https://github.com/daluu/textbelt-clients/raw/master/textbelter.xpi]]
+
+[[Firefox add-on/extension|https://addons.mozilla.org/en-US/firefox/addon/textbelter/]]
 
 [[Safari Extension|https://github.com/daluu/textbelt-clients/raw/master/textbelter.safariextz]]
 unzip file (if needed), then double-click extracted file OR drag and drop it into Safari to install.
