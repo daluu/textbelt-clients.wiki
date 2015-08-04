@@ -10,7 +10,7 @@ A list of available clients to use with [[Textbelt|http://www.textbelt.com]], if
 [[Safari Extension|https://github.com/daluu/textbelt-clients/raw/master/textbelter.safariextz]]
 unzip file (if needed), then double-click extracted file OR drag and drop it into Safari to install.
 
-Opera Extension - coming soon
+[[Opera Extension|https://addons.opera.com/en/extensions/details/textbelter/?display=en]]
 
 Windows Phone 8.1 app - coming soon
 
