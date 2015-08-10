@@ -1,4 +1,4 @@
-Welcome to the autosmsclients wiki!
+Welcome to the TextBelt clients wiki!
 
 [[Textbelt clients, installation and download|Textbelt-clients,-installation-and-download]]
 
