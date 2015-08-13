@@ -6,8 +6,7 @@ Those interested can fork project and submit pull requests for bug fixes, enhanc
 
 **Here's some suggestive thoughts:**
 
-* iPhone app (native or PhoneGap) - maybe base on work of [[this|http://www.raywenderlich.com/forums/viewtopic.php?f=2&t=18144
-]]?
+* iPhone app (native or PhoneGap) - maybe base on work of [[this|http://www.raywenderlich.com/forums/viewtopic.php?f=2&t=18144]]?
 * Windows Phone 7, 8 app - maybe base on work of [[this|https://dzone.com/articles/building-test-texting-system]]?
 * HTML5 app/version?
 * J2ME mobile Java app
