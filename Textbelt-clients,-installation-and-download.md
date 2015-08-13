@@ -37,7 +37,9 @@ Microsoft HTA app version (to run under IE7+) - coming soon
 [[AppleScript to send SMS on Mac|http://www.thundercloudconsulting.com/tn031/]]
 
 Windows Phone app (manual install)
+
 https://dzone.com/articles/building-test-texting-system
+
 https://dzone.com/sites/all/files/WindowsPhoneTest.zip
 
 [[Python script sample|http://www.reddit.com/r/Python/comments/2m8ved/textbelt_send_sms_with_no_signup/]]
@@ -45,8 +47,11 @@ https://dzone.com/sites/all/files/WindowsPhoneTest.zip
 [[jQuery simple example|https://gist.github.com/bryanjimenez/3ad2868d0e54142b7725]]
 
 Possible iPhone app development - Objective-C code for Textbelt
+
 http://www.raywenderlich.com/forums/viewtopic.php?f=2&t=18144
 
 Using Textbelt with curl and shell scripts
+
 http://ksuess.com/wp/?tag=textbelt
+
 http://osxdaily.com/2014/03/12/send-sms-text-message-from-command-line/
