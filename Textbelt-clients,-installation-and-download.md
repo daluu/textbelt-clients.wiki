@@ -12,9 +12,11 @@ unzip file (if needed), then double-click extracted file OR drag and drop it int
 
 [[Opera Extension|https://addons.opera.com/en/extensions/details/textbelter/?display=en]]
 
-Windows Phone 8.1 app - coming soon
+[[Windows Phone 8.1 app|https://www.microsoft.com/en-us/store/apps/textbelter/9nblggh1z2dg]]
 
-Windows 8 and 8.1 (Metro/Store) app - coming soon
+***NOTE:*** alternatively, if you prefer a different, cooler UI and have the ability to [[build/compile your own Windows phone app, see this|https://dzone.com/articles/building-test-texting-system]]
+
+[[Windows 8 and 8.1 (Metro/Store) app|https://www.microsoft.com/en-us/store/apps/textbelter/9nblggh1z2dg]]
 
 Mac OS X dashboard widget - coming soon
 
