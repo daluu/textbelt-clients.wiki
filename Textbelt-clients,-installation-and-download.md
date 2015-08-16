@@ -18,13 +18,11 @@ unzip file (if needed), then double-click extracted file OR drag and drop it int
 
 [[Windows 8 and 8.1 (Metro/Store) app|https://www.microsoft.com/en-us/store/apps/textbelter/9nblggh1z2dg]]
 
-Mac OS X dashboard widget - coming soon
+[[Mac OS X dashboard widget|https://github.com/daluu/textbelt-clients/releases/download/1.0/TextBelter.wdgt.zip]] - unzip file then double-click extracted file to install.
 
-Unzip file then double-click extracted file to install.
+[[Windows 7/Vista gadget|https://github.com/daluu/textbelt-clients/releases/download/1.0/textbelter.gadget.zip]]
 
-Windows 7/Vista gadget - coming soon
-
-Unzip file then double-click extracted file to install. **NOTE:** If you have problems installing the gadget, you can rename the file from textbelter.gadget to textbelter.zip then be sure extracted folder is named textbelter.gadget and finally copy folder to ***%UserProfile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets***, where ***%UserProfile%*** is usually ***C:\Users\YourUsername***. You may have to set folder options to show hidden and system files to find this folder location. Once copied, the gadget should show up in the gadgets list to add/install.
+Unzip file then double-click extracted file to install. **NOTE:** If you have problems installing the gadget, you can rename the file from textbelter.gadget to textbelter.zip then be sure extracted folder is named textbelter.gadget and finally copy folder to ***%UserProfile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets***, where ***%UserProfile%*** is usually ***C:\Users\YourUsername***. You may have to set folder options to show hidden and system files to find this folder location. Once copied, the gadget should show up in the gadgets list to add/install. The gadget might have some issues with providing status after sending message, haven't figured out the problem yet.
 
 Microsoft HTA app version (to run under IE7+) - coming soon
 
