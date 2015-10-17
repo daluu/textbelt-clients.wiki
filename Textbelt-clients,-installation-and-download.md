@@ -36,8 +36,6 @@ Microsoft HTA app version (to run under IE7+) - coming soon
 
 [[Python script sample|http://www.reddit.com/r/Python/comments/2m8ved/textbelt_send_sms_with_no_signup/]]
 
-[[jQuery simple example|https://gist.github.com/bryanjimenez/3ad2868d0e54142b7725]]
-
 Windows Phone app (manual install):
 
 https://dzone.com/articles/building-test-texting-system
@@ -53,3 +51,9 @@ Using Textbelt with curl and shell scripts:
 http://ksuess.com/wp/?tag=textbelt
 
 http://osxdaily.com/2014/03/12/send-sms-text-message-from-command-line/
+
+jQuery examples:
+
+https://gist.github.com/bryanjimenez/3ad2868d0e54142b7725
+
+https://github.com/esmith-ssd/textbelt/blob/9b3348ae10b27b942e239af9b45257bc58b15ae9/server/views/ajax_front_end_example.html
