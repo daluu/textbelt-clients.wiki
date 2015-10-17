@@ -1,6 +1,6 @@
 A list of available clients to use with [[Textbelt|http://www.textbelt.com]], if you don't want to use curl, REST, or build your own client. Most are to be installed/downloaded, and some are web accessible.
 
-**Clients from this project**
+##**Clients from this project**
 
 [[Google Chrome Extension|https://chrome.google.com/webstore/detail/textbelter/clciehobfheendclpnmbgbalelignpoa]]
 
@@ -26,7 +26,7 @@ Unzip file then double-click extracted file to install. **NOTE:** If you have pr
 
 Microsoft HTA app version (to run under IE7+) - coming soon
 
-**Textbelt API/service clients by others and provider of Textbelt API/service itself**
+##**Textbelt API/service clients by others and provider of Textbelt API/service itself**
 
 [[Textbelt API/service and node.js client|https://github.com/typpo/textbelt]]
 
@@ -34,7 +34,7 @@ Microsoft HTA app version (to run under IE7+) - coming soon
 
 [[AppleScript to send SMS on Mac|http://www.thundercloudconsulting.com/tn031/]]
 
-Windows Phone app (manual install)
+Windows Phone app (manual install):
 
 https://dzone.com/articles/building-test-texting-system
 
@@ -44,11 +44,11 @@ https://dzone.com/sites/all/files/WindowsPhoneTest.zip
 
 [[jQuery simple example|https://gist.github.com/bryanjimenez/3ad2868d0e54142b7725]]
 
-Possible iPhone app development - Objective-C code for Textbelt
+Possible iPhone app development - Objective-C code for Textbelt:
 
 http://www.raywenderlich.com/forums/viewtopic.php?f=2&t=18144
 
-Using Textbelt with curl and shell scripts
+Using Textbelt with curl and shell scripts:
 
 http://ksuess.com/wp/?tag=textbelt
 
