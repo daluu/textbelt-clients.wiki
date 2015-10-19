@@ -57,3 +57,7 @@ jQuery examples:
 https://gist.github.com/bryanjimenez/3ad2868d0e54142b7725
 
 https://github.com/esmith-ssd/textbelt/blob/9b3348ae10b27b942e239af9b45257bc58b15ae9/server/views/ajax_front_end_example.html
+
+##Using the Textbelt clients with self hosted option
+
+[[Go to this link...|Using-these-Textbelt-clients-with-self-hosted-option]]
