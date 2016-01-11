@@ -1,4 +1,4 @@
-The listed clients, especially the ones with source code here on Github can be used with the self hosted version of Textbelt rather than the default public service. If you wish to use with self hosted option, you have 3 options:
+The listed clients, especially the ones with source code here on Github can be used with the self hosted version of Textbelt rather than the default public service. If you wish to use with self hosted option, you have 3 options below. I suppose I could update the clients of this project to be configurable for URL with default being the public serivce that you can override for self hosting, but that's too much work for me LOL (send a pull request perhaps ;-) )
 
 1. Edit the source code to point to your self hosted Textbelt's hostname or IP address, then recompile/repackage the client (browser extension, app, etc.), you won't have to publish/distribute it in app store or browser extension gallery however, since it's use is specific to you, just install/deploy internally.
 
