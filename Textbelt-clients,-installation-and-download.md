@@ -4,7 +4,6 @@ A list of available clients to use with [[Textbelt|http://www.textbelt.com]], if
 
 [[Google Chrome Extension|https://chrome.google.com/webstore/detail/textbelter/clciehobfheendclpnmbgbalelignpoa]]
 
-
 [[Firefox add-on/extension|https://addons.mozilla.org/en-US/firefox/addon/textbelter/]]
 
 [[Safari Extension|https://github.com/daluu/textbelt-clients/raw/master/textbelter.safariextz]]
@@ -24,7 +23,9 @@ unzip file (if needed), then double-click extracted file OR drag and drop it int
 
 Unzip file then double-click extracted file to install. **NOTE:** If you have problems installing the gadget, you can rename the file from textbelter.gadget to textbelter.zip then be sure extracted folder is named textbelter.gadget and finally copy folder to ***%UserProfile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets***, where ***%UserProfile%*** is usually ***C:\Users\YourUsername***. You may have to set folder options to show hidden and system files to find this folder location. Once copied, the gadget should show up in the gadgets list to add/install. The gadget might have some issues with providing status after sending message, haven't figured out the problem yet.
 
-Microsoft HTA app version (to run under IE7+) - coming soon
+**Microsoft HTA** app version (to run under IE7+) - download files from ```web``` directory, the HTA file, htaclient.js, and the ICO file.
+
+[[MOBILE/TABLET WEB CLIENT|http://daluu.github.io/textbelt-clients/]] <-- click, or go download the files from the ```web``` directory.
 
 ##**Textbelt API/service clients by others and provider of Textbelt API/service itself**
 
